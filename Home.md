@@ -81,10 +81,9 @@ The number of epochs varied from 200 to 1000, however, after 400 epochs little c
 
 ***
 Below, there are the results of 3 baseline models with 3 different schedulers
-<img>
-<img>
-<img>
-
+![](https://github.com/MonikaMelK/green-arch/blob/main/presentation/240203-dlproject-visuals-model01.jpg)
+![](https://github.com/MonikaMelK/green-arch/blob/main/presentation/240203-dlproject-visuals-model02.jpg)
+![](https://github.com/MonikaMelK/green-arch/blob/main/presentation/3img.jfif)
 # Dreambooth model
 The final project was built on top of the [hackaton Dreambooth](https://github.com/huggingface/diffusion-models-class/tree/main/hackathon) notebook. The code required some changes to include the description of the image. Because I didn’t know how to handle that, I completed [image captioning](https://colab.research.google.com/drive/1J7gaW3HRLHmsxqAKOrG-5ei1wljpagqt?usp=sharing) notebook. The aim of this notebook was to learn how to fine-tune GiT on a custom image captioning dataset. It included the code which I implemented in my [final Dreambooth](https://drive.google.com/file/d/1ooGbF7jEK-hx1tDPqOvCO2WB1zYXe1gR/view?usp=sharing) notebook:
 
