@@ -137,7 +137,8 @@ I trained 2 models:
 
 Beside changing the code to suit my image captioning dataset, there was not too much work to do but to try out prompts (as I left out the learning rate of 6e01 and 400 epochs.) Below, these are the images generated on the first model (on yet not completed dataset of 34 images):
 
-<img>
+Prompt: A photo of a residential building with terraces protecting the windows from direct sunlight"
+
 <img>
 
 Balconies and weird patches of the greenery (on the left) suggest that to some extent, model learned the concept of “protecting the windows from the sun”, which is an example of design choice to have more energy efficient building.
