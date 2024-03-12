@@ -87,48 +87,48 @@ Below, there are the results of 3 baseline models with 3 different schedulers
 # Dreambooth model
 The final project was built on top of the [hackaton Dreambooth](https://github.com/huggingface/diffusion-models-class/tree/main/hackathon) notebook. The code required some changes to include the description of the image. Because I didn’t know how to handle that, I completed [image captioning](https://colab.research.google.com/drive/1J7gaW3HRLHmsxqAKOrG-5ei1wljpagqt?usp=sharing) notebook. The aim of this notebook was to learn how to fine-tune GiT on a custom image captioning dataset. It included the code which I implemented in my [final Dreambooth](https://drive.google.com/file/d/1ooGbF7jEK-hx1tDPqOvCO2WB1zYXe1gR/view?usp=sharing) notebook:
 
-`# MY IMPLEMENTATION
-from torch.utils.data import Dataset
-from torchvision import transforms
 
-class DreamBoothDataset(Dataset):
-    def __init__(self, dataset, tokenizer, height = 72, width = 128):
-        self.dataset = dataset
-        # instance prompt is something different like encoding = self.processor(images=item["image"], text=item["text"], padding="max_length", return_tensors="pt")
-        self.tokenizer = tokenizer
-        self.image_size = (height, width)
-        self.transforms = transforms.Compose(
-            [
-                transforms.Resize(self.image_size),  # Resize
-                transforms.RandomHorizontalFlip(),  # Randomly flip (data augmentation)
-                transforms.ToTensor(),  # Convert to tensor (0, 1)
-                transforms.Normalize([0.5], [0.5]),
-            ]
-        )
+`from torch.utils.data import Dataset`
+`from torchvision import transforms`
 
-    def __len__(self):
-        return len(self.dataset)
+`class DreamBoothDataset(Dataset):`
+    `def __init__(self, dataset, tokenizer, height = 72, width = 128):`
+        `self.dataset = dataset`
+        `# instance prompt is something different like encoding = self.processor(images=item["image"], text=item["text"], padding="max_length", return_tensors="pt")`
+        `self.tokenizer = tokenizer`
+        `self.image_size = (height, width)`
+        `self.transforms = transforms.Compose(`
+            `[`
+                `transforms.Resize(self.image_size),  # Resize`
+                `transforms.RandomHorizontalFlip(),  # Randomly flip (data augmentation)`
+                `transforms.ToTensor(),  # Convert to tensor (0, 1)`
+                `transforms.Normalize([0.5], [0.5]),`
+            `]`
+        `)`
 
-    def __getitem__(self, idx):
+    `def __len__(self):`
+        `return len(self.dataset)`
 
-        example = {}
+    `def __getitem__(self, idx):`
 
-        # okay so lets first have item which has all the info about the single image
-        item = self.dataset[idx]
-        # IMAGE
-        # the same step as self.processor(images=item["image"], ...)
-        image=item["image"]
-        example["instance_images"] = self.transforms(image)
+        `example = {}`
 
-        # TEXT - description of the image
-        # the same step as self.processor(..., text=item["text"], padding="max_length", return_tensors="pt")
-        example["instance_prompt_ids"] = self.tokenizer(
-            text=item["text"],
-            padding="do_not_pad",
-            truncation=True,
-            max_length=self.tokenizer.model_max_length,
-        ).input_ids
-        return example`
+        `# okay so lets first have item which has all the info about the single image`
+        `item = self.dataset[idx]`
+        `# IMAGE`
+        `# the same step as self.processor(images=item["image"], ...)`
+        `image=item["image"]`
+        `example["instance_images"] = self.transforms(image)`
+
+        `# TEXT - description of the image`
+        `# the same step as self.processor(..., text=item["text"], padding="max_length", return_tensors="pt")`
+        `example["instance_prompt_ids"] = self.tokenizer(`
+            `text=item["text"],`
+            `padding="do_not_pad",`
+            `truncation=True,`
+            `max_length=self.tokenizer.model_max_length,`
+        `).input_ids`
+        `return example`
 
 I trained 2 models:
 
