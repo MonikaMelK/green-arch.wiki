@@ -8,11 +8,11 @@ The project was divided into several phases, which sometimes occurred simultaneo
 
 TIMELINE Below the image representing how the project evolved and many steps being undertaken in parallel.
 
-[<img>](https://github.com/MonikaMelK/green-arch/blob/main/presentation/240203-dlproject-visuals-timeline.jpg)
+![<img>](https://github.com/MonikaMelK/green-arch/blob/main/presentation/240203-dlproject-visuals-timeline.jpg)
 
 COMPONENTS. Below chart shows the elements of the final model.
 
-[<img>](https://github.com/MonikaMelK/green-arch/blob/main/presentation/240212-dlproject-visuals-components.jpg)
+![<img>](https://github.com/MonikaMelK/green-arch/blob/main/presentation/240212-dlproject-visuals-components.jpg)
 
 All the notebooks used in this project:
 dataset building
