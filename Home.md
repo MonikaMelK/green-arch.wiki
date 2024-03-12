@@ -150,7 +150,7 @@ I think the image on the left is quite funny looking, and the one on the right i
 
 Next prompt: a photo of a house with gable roof with photovoltaic and retracted atrium with a tree,  guidance_scale = 9
 
-https://github.com/MonikaMelK/green-arch/blob/main/presentation/2024-02-03%20at%2018-01-23.png
+![](https://github.com/MonikaMelK/green-arch/blob/main/presentation/2024-02-03%20at%2018-01-23.png)
 
 I think that the design of the building on the right is surprisingly creative, heading in a good direction: protected from sun glazing, overhangs.
 
@@ -193,7 +193,17 @@ Even though I would like to utilize more sophisticated measures, like Pick-score
 
 # Summary
 
-<imgs with results>
+![](https://github.com/MonikaMelK/green-arch/blob/main/results/27.jpg)
+![](https://github.com/MonikaMelK/green-arch/blob/main/results/28.jpg)
+![](https://github.com/MonikaMelK/green-arch/blob/main/results/29.jpg)
+![](https://github.com/MonikaMelK/green-arch/blob/main/results/30.jpg)
+![](https://github.com/MonikaMelK/green-arch/blob/main/results/31.jpg)
+![](https://github.com/MonikaMelK/green-arch/blob/main/results/32.jpg)
+![](https://github.com/MonikaMelK/green-arch/blob/main/results/33.jpg)
+![](https://github.com/MonikaMelK/green-arch/blob/main/results/34.jpg)
+![](https://github.com/MonikaMelK/green-arch/blob/main/results/35.jpg)
+![](https://github.com/MonikaMelK/green-arch/blob/main/results/36.jpg)
+![](https://github.com/MonikaMelK/green-arch/blob/main/results/37.jpg)
 
 It appears that both models grasped the idea of what the elements of sustainable architecture are. Though shading systems were not directly included in the text descriptions, the models identified several components such as overhangs, slats, gable roofs, terraces, and balconies as part of the shading system. It seemed that for typologies other than single-family houses, the model was more limited, especially in office buildings. When materials for the elevation were not specified, the descriptions were completely dull, despite prompting for shading elements. The reason for this might be due to too few examples of this typology in the dataset. Both models performed surprisingly well when it came to design; the features they combined and the proportions of elements resulted in appealing buildings.
 
