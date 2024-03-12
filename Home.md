@@ -31,8 +31,7 @@ Sustainable architecture can be a mixture of vernacular (traditional) and modern
 
 The search was conducted by filtering projects which included the tag "sustainable architecture". There was no limit with regard to the typology of the building. That's why the dataset contains many typologies: residential, single-house, mixed-use, office, youth centers, cultural centers, and more.
 
-<img>
-
+![<img>](https://github.com/MonikaMelK/green-arch/blob/main/presentation/240203-dlproject-visuals-images.jpg)
 
 Images were chosen based on the visibility of the facade, with a preference for more frontal pictures. The images came in a variety of sizes and proportions. Therefore, each image was resized to a smaller size (254x143px), and white padding was added to the left and right sides to achieve the same ratio of width to height (16:9).
 
@@ -58,7 +57,7 @@ What are the step for the baseline model?
 4. Defining scheduler (adding noise to the images): DDPMScheduler was used with 1000 timesteps.
 5. Displaying images with the noise to inspect the correctness of the operation
 
-<img>
+![](https://github.com/MonikaMelK/green-arch/blob/main/presentation/2024-02-07%20at%2018-17-36.jpg)
 
 1. Defining the UNet2DModel
 2. Creating the training loop: defining Optimizer, learning rate and number of epochs
