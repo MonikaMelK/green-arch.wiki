@@ -4,15 +4,15 @@ The idea of this project was to build a model for text-to-image generation, with
 
 The project was divided into several phases, which sometimes occurred simultaneously. First, I had to build the dataset. Then, I needed to understand how StyleGAN works to be able to build my own model. After the learning process and several trials on my own dataset, on top of the pre-trained StyleGAN, VAE, and tokenizer models, I was able to train my final model. The last step focused on evaluation and fine-tuning.
 
-<img>
+![](https://github.com/MonikaMelK/green-arch/blob/main/presentation/240203-dlproject-visuals-first.jpg)
 
 TIMELINE Below the image representing how the project evolved and many steps being undertaken in parallel.
 
-<img>
+[<img>](https://github.com/MonikaMelK/green-arch/blob/main/presentation/240203-dlproject-visuals-timeline.jpg)
 
 COMPONENTS. Below chart shows the elements of the final model.
 
-<img>
+[<img>](https://github.com/MonikaMelK/green-arch/blob/main/presentation/240212-dlproject-visuals-components.jpg)
 
 All the notebooks used in this project:
 dataset building
@@ -31,7 +31,8 @@ Sustainable architecture can be a mixture of vernacular (traditional) and modern
 
 The search was conducted by filtering projects which included the tag "sustainable architecture". There was no limit with regard to the typology of the building. That's why the dataset contains many typologies: residential, single-house, mixed-use, office, youth centers, cultural centers, and more.
 
-![](https://github.com/MonikaMelK/green-arch/blob/main/presentation/240203-dlproject-visuals-first.jpg)
+<img>
+
 
 Images were chosen based on the visibility of the facade, with a preference for more frontal pictures. The images came in a variety of sizes and proportions. Therefore, each image was resized to a smaller size (254x143px), and white padding was added to the left and right sides to achieve the same ratio of width to height (16:9).
 
